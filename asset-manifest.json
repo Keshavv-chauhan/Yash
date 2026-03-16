@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Yash/static/css/main.11ad0994.css",
+    "main.js": "/Yash/static/js/main.56558eea.js",
+    "static/js/453.ddad26bc.chunk.js": "/Yash/static/js/453.ddad26bc.chunk.js",
+    "index.html": "/Yash/index.html",
+    "main.11ad0994.css.map": "/Yash/static/css/main.11ad0994.css.map",
+    "main.56558eea.js.map": "/Yash/static/js/main.56558eea.js.map",
+    "453.ddad26bc.chunk.js.map": "/Yash/static/js/453.ddad26bc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.11ad0994.css",
+    "static/js/main.56558eea.js"
+  ]
+}
